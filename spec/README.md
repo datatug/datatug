@@ -1,6 +1,6 @@
 # Specifications
 
-Public SpecScore-formatted specifications and ideas for DataTug. Per-surface implementation specs live in [`datatug-cli/spec`](https://github.com/datatug/datatug-cli/tree/main/spec) and link back here through `**Implements:**` references.
+Public SpecsCore-formatted specifications and ideas for DataTug. Per-surface implementation specs live in [`datatug-cli/spec`](https://github.com/datatug/datatug-cli/tree/main/spec) and link back here through `**Implements:**` references.
 
 ## Contents
 

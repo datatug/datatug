@@ -1,4 +1,4 @@
-# SpecScore Repo Config Schema: https://specscore.md/repo-config
+# SpecsCore Repo Config Schema: https://specscore.md/repo-config
 
 project:
     title: DataTug
@@ -6,14 +6,14 @@ project:
     org: datatug
     repo: datatug
 
-# Reviewer gates. `gates:` is not part of the SpecScore repo-config schema; it is
+# Reviewer gates. `gates:` is not part of the SpecsCore repo-config schema; it is
 # consumed by the SpecStudio skills and preserved per REQ:unknown-fields-preserved.
 # Both stage keys carry the same reviewers so the gate resolves whichever key the
 # consuming skill looks for (`specify` and `feature.approved`).
 gates:
     specify:
         reviewers:
-            - description: Baseline SpecScore Feature reviewer (BA/Developer/QA lenses)
+            - description: Baseline SpecsCore Feature reviewer (BA/Developer/QA lenses)
               name: spec-reviewer
               prompt: .specscore/reviewers/feature-spec-reviewer.md
               type: ai
@@ -22,7 +22,7 @@ gates:
               type: human
     feature.approved:
         reviewers:
-            - description: Baseline SpecScore Feature reviewer (BA/Developer/QA lenses)
+            - description: Baseline SpecsCore Feature reviewer (BA/Developer/QA lenses)
               name: spec-reviewer
               prompt: .specscore/reviewers/feature-spec-reviewer.md
               type: ai

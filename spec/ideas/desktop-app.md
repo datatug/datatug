@@ -59,7 +59,7 @@ A timeboxed spike (about two days): wrap the current `datatug-apps` build in a T
 | Might-be-true | A desktop listing (Homebrew cask, direct download) is a meaningful acquisition channel | Compare install sources after a first release |
 
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** TBD at design time
 - **Existing Features affected:** surfaces (a new surface), the CLI/web chat bridge

@@ -68,7 +68,7 @@ One cycle, internal dogfood. Build the DataTug CLI daemon (bound to loopback wit
 | Might-be-true | This daemon backend can later become the shared engine the approved Capability's Web Implementation consumes. | Sketch that Web Implementation against the daemon's API. Acceptance: it is additive, not a redesign. |
 
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:**
   - In `datatug-cli/`: a DataTug CLI daemon Feature (`serve`: per-tab dual-mode state — TugQL dalgo-AST ⇄ TugQL-YAML or verbatim native text+params — with a native renderer, read-only execution, an **MCP server** for the agent, an **HTTP/WS endpoint** for the web, two-way sync, and the multi-option disambiguation flow).

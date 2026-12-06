@@ -5,7 +5,7 @@ status: Implementing
 
 # Feature: Hosted Google Cloud log evidence
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/datatug/datatug/spec/features/hosted-google-cloud-log-evidence?op=explore) | [Edit](https://specscore.studio/app/github.com/datatug/datatug/spec/features/hosted-google-cloud-log-evidence?op=edit) | [Ask question](https://specscore.studio/app/github.com/datatug/datatug/spec/features/hosted-google-cloud-log-evidence?op=ask) | [Request change](https://specscore.studio/app/github.com/datatug/datatug/spec/features/hosted-google-cloud-log-evidence?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/datatug/datatug/spec/features/hosted-google-cloud-log-evidence?op=explore) | [Edit](https://specscore.studio/app/github.com/datatug/datatug/spec/features/hosted-google-cloud-log-evidence?op=edit) | [Ask question](https://specscore.studio/app/github.com/datatug/datatug/spec/features/hosted-google-cloud-log-evidence?op=ask) | [Request change](https://specscore.studio/app/github.com/datatug/datatug/spec/features/hosted-google-cloud-log-evidence?op=request-change) |
 **Status:** Implementing
 **Source Ideas:** —
 

@@ -53,7 +53,7 @@ After measured demand, support one explicitly selected typed field, build and re
 | Might-be-true | Lazy local index creation and eviction fit the existing cache lifecycle | Prototype one field and verify schema-version migration, authorization and eviction tests |
 
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** TBD at design time
 - **Existing Features affected:** none
