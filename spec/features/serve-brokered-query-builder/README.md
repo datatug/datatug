@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 
@@ -311,4 +311,4 @@ From the source Idea `serve-brokered-query-builder`:
 - [tugql-datatug-query-lanaguage-needs-definition-and](../../ideas/seeds/tugql-datatug-query-lanaguage-needs-definition-and.md) — captured 2026-06-05 by user
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

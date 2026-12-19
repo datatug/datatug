@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Approved
 ---
 
@@ -102,4 +102,4 @@ select (
 - What is the versioning/compatibility policy for TugQL once queries are saved to disk (schema evolution, forward/backward compatibility)?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

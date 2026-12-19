@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Implementing
 ---
 
@@ -354,4 +354,4 @@ Before initializing or trusting the barrier in production, deploy guard-aware wr
 - [Google OpenID Connect](https://developers.google.com/identity/openid-connect/openid-connect): the stable `sub` identifier and optional email claim.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

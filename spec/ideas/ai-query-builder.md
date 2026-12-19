@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Specified
 ---
 
@@ -83,4 +83,4 @@ One cycle, dogfooded internally. (1) Author the AI Query Builder **Capability** 
 - Which repo owns the Capability long-term — `datatug/` is chosen here — and how is that ownership made discoverable from the Implementations? (Mirrors an open question in the upstream capability Feature.)
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

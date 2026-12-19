@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Draft
 ---
 
@@ -69,3 +69,6 @@ A timeboxed spike (about two days): wrap the current `datatug-apps` build in a T
 
 - Tauri or another shell: confirm in the spike (recommended shell is Tauri).
 - Which trigger un-parks this: bridge breakage, user demand, or a distribution goal?
+
+---
+*This document follows the https://specscore.org/idea-specification*
